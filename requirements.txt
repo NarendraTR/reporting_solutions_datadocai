@@ -1,0 +1,21 @@
+# Core AI/ML Libraries  
+anthropic==0.73.0  
+openai==1.60.2
+  
+# Web Framework  
+streamlit==1.50.0
+  
+# Data Processing  
+pandas>=2.0.0  
+openpyxl>=3.1.0  
+numpy>=1.24.0
+  
+# HTTP Requests  
+requests>=2.31.0  
+urllib3>=2.0.0
+  
+# Type Hints (for Python < 3.9 compatibility)  
+typing-extensions>=4.8.0
+  
+# Optional: For better SSL handling on internal networks  
+# certifi>=2023.7.22  
